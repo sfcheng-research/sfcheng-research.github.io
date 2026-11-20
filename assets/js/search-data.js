@@ -125,12 +125,7 @@ ninja.data = [{
             },},{id: "news-our-paper-constrained-pricing-in-logit-based-revenue-management-with-qian-shao-and-tien-mai-is-accepted-at-informs-journal-on-computing",
           title: 'Our paper, “Constrained Pricing in Logit-based Revenue Management,” (with Qian Shao and Tien...',
           description: "",
-          section: "News",},{id: "news-recruiting-highly-motivated-phd-students",
-          title: 'Recruiting highly motivated PhD students',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/n_16/";
-            },},{id: "news-assuming-the-independent-director-position-at-cloudmile",
+          section: "News",},{id: "news-assuming-the-independent-director-position-at-cloudmile",
           title: 'Assuming the Independent Director position at CloudMile',
           description: "",
           section: "News",},{id: "news-the-hidden-cost-of-perceived-gender-bias-in-stem-education",
@@ -143,6 +138,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/n_19/";
+            },},{id: "news-fully-funded-phd-opportunities-2027-aug-intake",
+          title: 'Fully-Funded PhD Opportunities (2027 Aug Intake)',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/n_16/";
             },},{id: "projects-driver-guidance-system-dgs-for-taxi-drivers",
           title: 'Driver Guidance System (DGS) for Taxi Drivers',
           description: "DGS enables taxi drivers to be more productive by digesting real-time demands and competitions.",

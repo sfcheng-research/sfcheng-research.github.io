@@ -163,6 +163,11 @@ ninja.data = [{
           description: "Getting things done by leveraging the power of crowd.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/mcs/";
+            },},{id: "projects-taxi-amp-ride-hailing-markets",
+          title: 'Taxi &amp;amp; Ride-Hailing Markets',
+          description: "Understanding demand, supply, and platform economics",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/taxi-ride-hailing-markets/";
             },},{
         id: 'social-cv',
         title: 'CV',

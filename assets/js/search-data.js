@@ -143,7 +143,10 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/n_16/";
-            },},{id: "projects-driver-guidance-system-dgs-for-taxi-drivers",
+            },},{id: "news-our-paper-keeping-the-core-dynamic-fair-and-stable-cost-sharing-for-freight-forwarding-with-pang-jin-tan-is-accepted-at-forty-first-annual-aaai-conference-on-artificial-intelligence-aaai-27",
+          title: 'Our paper, “Keeping the Core: Dynamic Fair and Stable Cost Sharing for Freight...',
+          description: "",
+          section: "News",},{id: "projects-driver-guidance-system-dgs-for-taxi-drivers",
           title: 'Driver Guidance System (DGS) for Taxi Drivers',
           description: "DGS enables taxi drivers to be more productive by digesting real-time demands and competitions.",
           section: "Projects",handler: () => {
